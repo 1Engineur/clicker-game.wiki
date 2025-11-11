@@ -11,7 +11,7 @@ Johannes – Team Leader
 
 Johannes oversees the team’s workflow, coordinating tasks and ensuring projects are completed efficiently. As team leader, he provides guidance, sets priorities, and keeps the team motivated.
 
-James – Image Designer
+James – Illustrator Architect
 
 James handles all visual content, including graphics, illustrations, and design elements. His creative vision ensures our projects are visually engaging and consistent with our brand.
 
